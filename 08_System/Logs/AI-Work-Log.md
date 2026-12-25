@@ -29,6 +29,107 @@ MyKnowledge 볼트에서 AI가 수행한 파일 읽기, 생성, 수정 작업 �
 
 ## 작업 이력
 
+### 2026-12-25
+- **작업 날짜**: `2026-12-25`
+- **작업 목적**: 피부 관련 지식 노트 분류 체계 정리와 Inbox 스킬 규칙 갱신
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `03_Knowledge/Health`의 피부 관련 후보 노트, `.github/skills/inbox/SKILL.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `03_Knowledge/Knowledge.md`
+- **생성한 파일**: `03_Knowledge/Skin/` 폴더
+- **수정한 파일**: `.github/skills/inbox/SKILL.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `03_Knowledge/Knowledge.md`, `08_System/Logs/AI-Work-Log.md`
+- **이동한 파일**: 약국 연고 성분별 선택 가이드, 블랙헤드 피지 성분 관리, 색소 침착과 피부 장벽 회복, 코 피지 관리 핵심 루틴, 피부 관리 루틴, 흉터와 색소침착 관리 제품, 홍조 예민 피부 케어 루틴 노트를 `03_Knowledge/Skin/`로 이동
+- **주요 변경 내용**: 피부 관리와 피부 증상 자료를 별도 `Skin` 분류로 정리하고 Inbox 스킬과 지식 변환 프롬프트에 분류 규칙을 추가
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25
+- **작업 날짜**: `2026-12-25`
+- **작업 목적**: 개발 관련 지식 노트 분류 체계 정리와 Inbox 스킬 규칙 갱신
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `03_Knowledge/Methods`의 개발 관련 후보 노트, `.github/skills/inbox/SKILL.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `03_Knowledge/Knowledge.md`
+- **생성한 파일**: `03_Knowledge/Develop/` 폴더
+- **수정한 파일**: `.github/skills/inbox/SKILL.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `03_Knowledge/Knowledge.md`, `08_System/Logs/AI-Work-Log.md`
+- **이동한 파일**: `03_Knowledge/Methods/스크롤 방향에 따른 요소 표시 전환.md`, `03_Knowledge/Methods/Next.js와 Shadcn 프로젝트 셋팅.md`, `03_Knowledge/Methods/DOM 콘텐츠 로딩 후 스크립트 실행.md`를 `03_Knowledge/Develop/`로 이동
+- **주요 변경 내용**: 개발·프로그래밍 자료를 별도 `Develop` 분류로 정리하고 Inbox 스킬과 지식 변환 프롬프트에 분류 규칙을 추가
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 07:47
+- **작업 날짜**: `2026-12-25 07:47`
+- **작업 목적**: `00_Inbox` 미처리 Markdown 자료 8건 일괄 분석, 지식 노트 통합 및 아카이브 이동
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제.md 07-45-16-185.md`, `00_Inbox/무제 1.md 07-45-16-081.md`, `00_Inbox/무제 2.md 07-45-16-119.md`, `00_Inbox/무제 3.md 07-45-16-143.md`, `00_Inbox/무제 4.md 07-45-16-153.md`, `00_Inbox/무제 5.md 07-45-16-157.md`, `00_Inbox/무제 7.md 07-45-16-169.md`, `00_Inbox/무제 8.md 07-45-16-172.md`
+- **생성한 파일**: `03_Knowledge/Travel/서울 불꽃축제 관람 명당.md`, `03_Knowledge/Travel/종로 을지로 맛집 북마크.md`
+- **수정한 파일**: 여행 북마크, 쿠팡파트너스, 스레드 성장, 유튜브 수익화, 영양제, 약국 연고, 코 피지, 드로잉 독학 노트, `04_Sources/Sources.md`, 위 Inbox 원본 8건
+- **주요 변경 내용**: 서울 불꽃축제와 종로·을지로 맛집을 신규 노트로 정리했고 여행지 북마크와 제휴마케팅·스레드·유튜브 지표·영양제·피부 성분·드로잉 독학 기존 노트에 관련 내용을 통합한 뒤 원본의 처리 완료 상태를 기록하고 아카이브로 이동
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25
+- **작업 날짜**: `2026-12-25`
+- **작업 목적**: `00_Inbox` 미처리 Markdown 자료 3건(`/inbox`) 분석, 지식 노트 변환 및 아카이브 이동
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/initScrollDirection.md`, `00_Inbox/Setting Project.md`, `00_Inbox/DOMContentLoaded.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `07_Templates/Concept.md`
+- **생성한 파일**: `03_Knowledge/Methods/스크롤 방향에 따른 요소 표시 전환.md`, `03_Knowledge/Methods/Next.js와 Shadcn 프로젝트 셋팅.md`, `03_Knowledge/Methods/DOM 콘텐츠 로딩 후 스크립트 실행.md`
+- **수정한 파일**: 위 Inbox 원본 3건(→ `09_Archive/`로 이동), `08_System/Logs/AI-Work-Log.md`
+- **주요 변경 내용**: 스크롤 방향 감지와 CSS 전환, Next.js·Shadcn 프로젝트 셋팅, DOMContentLoaded 실행 시점을 각각 Concept 형식 지식 노트로 정리하고 내부 링크와 원본 처리 완료 상태를 기록한 뒤 아카이브로 이동
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 07:52
+- **작업 날짜**: `2026-12-25 07:52`
+- **작업 목적**: `00_Inbox` 미처리 Markdown 자료 8건(`/inbox`) 일괄 분석, 지식 노트 생성 및 기존 노트 보완, 아카이브 이동
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제.md`, `00_Inbox/무제 1.md`, `00_Inbox/무제 2.md`, `00_Inbox/무제 3.md`, `00_Inbox/무제 4.md`, `00_Inbox/무제 5.md`, `00_Inbox/무제 6.md`, `00_Inbox/무제 7.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`
+- **생성한 파일**: `03_Knowledge/Life/들깨버섯볶음과 반숙 계란장 비율.md`, `03_Knowledge/Life/구독료 절약과 갱신 협상 팁.md`, `03_Knowledge/Travel/2025 쌍둥이자리 유성우 관측 메모.md`, `03_Knowledge/Principles/회고 질문과 삶의 우선순위 점검표.md`, `03_Knowledge/Business/콘텐츠 검증 순서와 퍼널 확장 전략.md`, `03_Knowledge/Finance/중장년 투자 루틴과 계좌 배분 메모.md`, `03_Knowledge/Technology/Antigravity 멀티 에이전트 개발 환경.md`
+- **수정한 파일**: 여행·식단·ETF·주택대출·퍼스널브랜딩·AI·유튜브·자기관리 관련 기존 노트, `04_Sources/Sources.md`, 위 Inbox 원본 8건(→ `09_Archive/`로 이동), `08_System/Logs/AI-Work-Log.md`
+- **주요 변경 내용**: 누적 스크린샷 요약을 여행·맛집·숙소·레시피·식단·재테크·세금·계좌·1인사업·AI·회고 주제로 분류하고 신규 Concept 노트를 생성했습니다. 기존 지식 노트에는 관련 메모와 검증 주의사항을 보완하고 출처 목록과 내부 링크를 연결했습니다. 세법·수익률·영업시간·가격·환급 혜택은 공식 정보 재확인이 필요하도록 표시했습니다.
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 07:41
+- **작업 날짜**: `2026-12-25 07:41`
+- **작업 목적**: `00_Inbox` 미처리 Markdown 자료 4건(`/inbox`) 분석, 지식 노트 변환 및 아카이브 이동
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제 9.md`, `00_Inbox/무제 10.md`, `00_Inbox/무제 11.md`, `00_Inbox/무제 12.md`
+- **생성한 파일**: `03_Knowledge/Methods/드로잉 독학 학습 사이트.md`, `03_Knowledge/Methods/상업용 영문 폰트 목록.md`, `03_Knowledge/Life/크림 마늘 버섯 치킨 레시피.md`, `03_Knowledge/Finance/주택 구매 대출 조합 전략.md`
+- **수정한 파일**: 여행 북마크, 부업 성장 과정, 현금 운용, 아파트 매수 점검, 영양제 섭취 가이드, 약국 연고 성분별 선택 가이드, 원본 4건 및 작업 로그
+- **주요 변경 내용**: 드로잉·영문 폰트·레시피·주택 대출 자료를 지식 노트로 생성하고 여행 명소, 수평 전문성, 투자 위험, 영양제와 외용제 주의사항을 기존 노트에 보완했습니다. 수익·질환 개선·대출 한도 관련 개인 주장은 검증 필요로 명시했으며 원본 4건의 처리 완료 상태를 기록한 뒤 `09_Archive/`로 이동했습니다.
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 07:20
+- **작업 날짜**: `2026-12-25 07:20`
+- **작업 목적**: `00_Inbox` 누적 스크린샷 요약 3건을 지식 노트로 정리
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제.md`, `00_Inbox/무제 1.md`, `00_Inbox/무제 2.md`
+- **생성한 파일**: `03_Knowledge/Business/평범함을 활용한 퍼스널 브랜딩 실행법.md`, `03_Knowledge/Business/AI 부업 모델 선택 기준.md`, `03_Knowledge/Travel/스크린샷 여행 북마크.md`
+- **수정한 파일**: 브랜드 철학과 경험 설계, 다양한 부업 수익 모델 목록, 부업에서 1인 사업으로 성장하는 과정, 디지털 노마드 온라인 수익 전략, 디자이너 해외 외주 플랫폼, 충동 차단과 일상 루틴, 원본 3건, 작업 로그
+- **주요 변경 내용**: 경험 조합 기반 퍼스널 브랜딩과 AI 부업 모델 선택 기준을 신규 노트로 생성했고, 지역별 여행 북마크를 별도 노트로 정리했습니다. 기존 브랜드·부업·외주·일상 루틴 노트에 내부 링크와 보완 내용을 추가한 뒤 원본의 처리 완료 상태를 기록하고 `09_Archive`로 이동
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 07:10
+- **작업 날짜**: `2026-12-25 07:10`
+- **작업 목적**: `00_Inbox` 미처리 Markdown 자료 10건 일괄 분석 및 지식 노트 변환
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제.md`, `00_Inbox/무제 1.md`, `00_Inbox/무제 2.md`, `00_Inbox/무제 3.md`, `00_Inbox/무제 4.md`, `00_Inbox/무제 5.md`, `00_Inbox/무제 6.md`, `00_Inbox/무제 7.md`, `00_Inbox/무제 8.md`, `00_Inbox/무제45.md`
+- **생성한 파일**: `03_Knowledge/Health/헬스 초보자 운동 루틴.md`, `03_Knowledge/Principles/충동 차단과 일상 루틴.md`, `03_Knowledge/Travel/구리와 성북구 맛집 카페 목록.md`, `03_Knowledge/Travel/강북 냉면 맛집 목록.md`, `03_Knowledge/Methods/EBSe 무료 영어 학습 활용법.md`, `03_Knowledge/Health/홍조 예민 피부 케어 루틴.md`, `03_Knowledge/Business/이모티콘 기획 승인 기준.md`, `03_Knowledge/Life/인테리어 콘센트 증설 위치.md`, `03_Knowledge/Methods/가성비 유튜브 촬영 장비.md`
+- **수정한 파일**: 기존 홈트레이닝 루틴, 도파민, ETF 절세 계좌, ISA 계좌, 피부 관리, 인테리어 시공, 해외 외주 플랫폼 노트와 원본 10건 및 작업 로그
+- **주요 변경 내용**: 운동 루틴과 충동 차단, 지역별 맛집 카페, EBS 영어 학습, 예민 피부 케어, 이모티콘 기획, 콘센트 증설, 유튜브 장비를 신규 지식 노트로 정리했고 ETF 계좌 세금과 해외 외주 수주 전략 등 기존 노트에 보완한 뒤 원본의 처리 완료 상태를 기록하고 `09_Archive`로 이동
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 07:03
+- **작업 날짜**: `2026-12-25 07:03`
+- **작업 목적**: `00_Inbox/무제.md` 인지왜곡 카드뉴스 요약을 지식 노트로 정리
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제.md`, `03_Knowledge/Principles/피해망상적 사고와 사실 확인 대화.md`, `03_Knowledge/Principles/문제 중심 일기 작성법.md`
+- **생성한 파일**: `03_Knowledge/Principles/인지왜곡 유형과 점검 방법.md`
+- **수정한 파일**: `03_Knowledge/Principles/피해망상적 사고와 사실 확인 대화.md`, `00_Inbox/무제.md`, `08_System/Logs/AI-Work-Log.md`
+- **주요 변경 내용**: 인지왜곡 9가지 유형과 현실 점검 방법을 Concept 지식 노트로 생성하고, 기존 피해망상 대화 노트에 인지왜곡 대응 관점과 내부 링크를 보완한 뒤 원본에 처리 완료 상태를 기록하고 `09_Archive/`로 이동
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
 ### 2026-12-17 17:12
 - **작업 날짜**: `2026-12-17 17:12`
 - **작업 목적**: `00_Inbox` 미처리 Markdown 자료(`/process`) 분석 및 지식 노트 변환
@@ -313,4 +414,26 @@ MyKnowledge 볼트에서 AI가 수행한 파일 읽기, 생성, 수정 작업 �
 - **수정한 파일**: 배당 ETF 노트와 인스타그램 성장 노트, 위 Inbox 원본 10건(→ `09_Archive/`로 이동), `08_System/Logs/AI-Work-Log.md`
 - **주요 변경 내용**: SNS 소액 수익화와 지출 방어, SMART 목표 실행, Printables 디지털 자산, AI 스킬·MCP 환경을 Concept 노트로 정리했고 배당 ETF 노트의 상품·수익 주장과 원금 위험을 보완하고 인스타그램 성장 노트에 장기 운영 관점을 통합한 뒤 원본의 처리 완료 상태를 기록하고 아카이브로 이동
 - **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-24 23:01
+- **작업 날짜**: `2026-12-24 23:01`
+- **작업 목적**: `Inbox` 스킬의 지식 노트 분류 규칙에 `Finance`와 `Life` 폴더 적용
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `.github/skills/inbox/SKILL.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `03_Knowledge/Knowledge.md`
+- **생성한 파일**: 없음
+- **수정한 파일**: `.github/skills/inbox/SKILL.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`, `03_Knowledge/Knowledge.md`, `08_System/Logs/AI-Work-Log.md`
+- **주요 변경 내용**: Inbox에서 새 지식 노트를 생성할 때 금융·투자 자료는 `Finance`, 생활 실용 팁은 `Life`, 건강·기술·여행·비즈니스·원칙·방법론 자료는 기존 하위 폴더로 분류하는 규칙을 추가
+- **사용자 승인 여부**: 승인
+- **작업 결과**: 완료
+
+### 2026-12-25 10:11
+- **작업 날짜**: `2026-12-25 10:11`
+- **작업 목적**: `00_Inbox` 미처리 Markdown 자료 1건(`/inbox`) 일괄 분석 및 지식 노트 변환
+- **사용한 AI 모델**: Copilot SDK in VS Code
+- **읽은 파일**: `00_Inbox/무제.md`, `08_System/Prompts/05-Inbox-to-Knowledge.md`
+- **생성한 파일**: `03_Knowledge/Finance/가족 전세자금 차용과 증여세 점검.md`
+- **수정한 파일**: `03_Knowledge/Business/스레드 팔로워 성장 루틴.md`, `03_Knowledge/Principles/나 자신 이사회 운영법.md`, `03_Knowledge/Health/헬스 초보자 운동 루틴.md`, `03_Knowledge/Health/홈트레이닝 루틴.md`, `03_Knowledge/Finance/자산관리 계좌 구조.md`, `00_Inbox/무제.md` (→ `09_Archive/`로 이동), `08_System/Logs/AI-Work-Log.md`
+- **주요 변경 내용**: 인스타그램 캡처의 콘텐츠 재가공과 현실 루틴을 기존 비즈니스·원칙 노트에 통합하고 가족 전세자금 차용·증여세는 검증 항목을 명시한 별도 Finance 노트로 생성했으며 운동 부족 신호는 진단이 아닌 생활 점검·기초 운동 관점으로 기존 건강 노트에 보완한 뒤 원본에 처리 완료 상태를 기록하고 아카이브로 이동
+- **사용자 승인 여부**: 전체 승인
 - **작업 결과**: 완료

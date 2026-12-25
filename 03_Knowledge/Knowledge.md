@@ -3,10 +3,15 @@
 ## 지식 분류
 
 - Business (비즈니스)
+- Develop (개발)
+- Finance (금융)
 - Health (건강)
+- Life (생활)
 - Methods (방법론)
 - Principles (원칙)
+- Skin (피부)
 - Technology (기술)
+- Travel (여행)
 
 ## 지식 정리 원칙
 

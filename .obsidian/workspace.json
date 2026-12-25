@@ -8,7 +8,7 @@
         "type": "tabs",
         "children": [
           {
-            "id": "ea619d496c59364c",
+            "id": "ddda68cb6e2f363b",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -34,17 +34,10 @@
             "id": "3a366c73689325d4",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "무제.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "무제"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
             }
           }
         ]
@@ -81,7 +74,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "tag:#DOM",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -125,9 +118,9 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "무제.md",
-                "collapseAll": false,
-                "extraContext": false,
+                "file": "00_Inbox/Inbox.md",
+                "collapseAll": true,
+                "extraContext": true,
                 "sortOrder": "alphabetical",
                 "showSearch": false,
                 "searchQuery": "",
@@ -144,7 +137,7 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "무제.md",
+                "file": "00_Inbox/무제.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -187,7 +180,7 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "무제.md",
+                "file": "00_Inbox/무제.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -196,12 +189,12 @@
               "title": "개요"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "horizontal",
-    "width": 300,
-    "collapsed": true
+    "width": 300
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,9 +207,45 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "3a366c73689325d4",
+  "active": "ddda68cb6e2f363b",
   "lastOpenFiles": [
     "00_Inbox/Inbox.md",
-    "무제.md"
+    "00_Inbox/무제.md",
+    "README.md",
+    "03_Knowledge/Technology/AI 사고 확장 프롬프트 기법.md",
+    "03_Knowledge/Technology/AI 비서 활용 구조.md",
+    "03_Knowledge/Technology/AI 도구 분류와 선택 기준.md",
+    "03_Knowledge/Technology/제미나이 캡컷 숏폼 자동화 파이프라인.md",
+    "03_Knowledge/Technology/바이브 코딩 실무 워크플로우.md",
+    "03_Knowledge/Technology/무료 대체 AI 도구 목록.md",
+    "03_Knowledge/Technology/구조화 데이터 SEO 실무.md",
+    "03_Knowledge/Skin/흉터와 색소침착 관리 제품.md",
+    "03_Knowledge/Skin/홍조 예민 피부 케어 루틴.md",
+    "03_Knowledge/Skin/피부 관리 루틴.md",
+    "03_Knowledge/Skin/코 피지 관리 핵심 루틴.md",
+    "03_Knowledge/Skin/약국 연고 성분별 선택 가이드.md",
+    "03_Knowledge/Skin/색소 침착과 피부 장벽 회복.md",
+    "03_Knowledge/Skin/블랙헤드 피지 성분 관리.md",
+    "03_Knowledge/Develop/스크롤 방향에 따른 요소 표시 전환.md",
+    "00_Inbox/무제 7.md",
+    "00_Inbox/무제 6.md",
+    "00_Inbox/무제 5.md",
+    "00_Inbox/무제 4.md",
+    "00_Inbox/무제 3.md",
+    "00_Inbox/무제 2.md",
+    "00_Inbox/무제 1.md",
+    "00_Inbox/무제 1.md 07-45-16-081.md",
+    "99_Assets/IMG_9976.PNG",
+    "99_Assets/IMG_9975.PNG",
+    "99_Assets/IMG_9974.PNG",
+    "99_Assets/IMG_9973.PNG",
+    "99_Assets/IMG_9797.PNG",
+    "99_Assets/IMG_9796.PNG",
+    "99_Assets/IMG_9795.PNG",
+    "99_Assets/IMG_9446.PNG",
+    "99_Assets/IMG_9383.PNG",
+    "99_Assets/IMG_9353.PNG",
+    "무제 1",
+    "무제"
   ]
 }
