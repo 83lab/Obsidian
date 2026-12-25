@@ -22,7 +22,11 @@
 
 ### 개인 생활
 
-- Personal (개인 생활)
+- [[Personal/Personal|Personal (개인 생활)]]
+
+### 봉사 활동
+
+- [[JW/Metropolitan/Experiences|Metropolitan]]
 
 ## 관리 원칙
 

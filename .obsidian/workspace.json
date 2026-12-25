@@ -4,34 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "011be327094a71c4",
+        "id": "38117e25fcd1f30a",
         "type": "tabs",
         "children": [
           {
-            "id": "ddda68cb6e2f363b",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_Inbox/Inbox.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Inbox"
-            }
-          }
-        ]
-      },
-      {
-        "id": "90f52841df5849f4",
-        "type": "tabs",
-        "children": [
-          {
-            "id": "3a366c73689325d4",
+            "id": "d4e4ef45b15c233a",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -207,34 +184,39 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "ddda68cb6e2f363b",
+  "active": "d4e4ef45b15c233a",
   "lastOpenFiles": [
-    "00_Inbox/Inbox.md",
-    "00_Inbox/무제.md",
-    "README.md",
-    "03_Knowledge/Technology/AI 사고 확장 프롬프트 기법.md",
-    "03_Knowledge/Technology/AI 비서 활용 구조.md",
-    "03_Knowledge/Technology/AI 도구 분류와 선택 기준.md",
-    "03_Knowledge/Technology/제미나이 캡컷 숏폼 자동화 파이프라인.md",
-    "03_Knowledge/Technology/바이브 코딩 실무 워크플로우.md",
-    "03_Knowledge/Technology/무료 대체 AI 도구 목록.md",
-    "03_Knowledge/Technology/구조화 데이터 SEO 실무.md",
-    "03_Knowledge/Skin/흉터와 색소침착 관리 제품.md",
-    "03_Knowledge/Skin/홍조 예민 피부 케어 루틴.md",
-    "03_Knowledge/Skin/피부 관리 루틴.md",
-    "03_Knowledge/Skin/코 피지 관리 핵심 루틴.md",
-    "03_Knowledge/Skin/약국 연고 성분별 선택 가이드.md",
-    "03_Knowledge/Skin/색소 침착과 피부 장벽 회복.md",
-    "03_Knowledge/Skin/블랙헤드 피지 성분 관리.md",
-    "03_Knowledge/Develop/스크롤 방향에 따른 요소 표시 전환.md",
-    "00_Inbox/무제 7.md",
-    "00_Inbox/무제 6.md",
-    "00_Inbox/무제 5.md",
-    "00_Inbox/무제 4.md",
-    "00_Inbox/무제 3.md",
-    "00_Inbox/무제 2.md",
-    "00_Inbox/무제 1.md",
-    "00_Inbox/무제 1.md 07-45-16-081.md",
+    "02_Areas/JW/Metropolitan/대특공 경험담 월말 광고 (중국어).md",
+    "02_Areas/JW/Metropolitan/2026/2026-02-18 (수) 홍기돈.md",
+    "02_Areas/JW/Metropolitan/Experiences.md",
+    "02_Areas/JW/Metropolitan/2026/2026-10-26 (월) 김종희.md",
+    "02_Areas/JW/Metropolitan/2026/2026-10-25 (일) 전보혜.md",
+    "02_Areas/JW/Metropolitan/2026/2026-10-19 (월) 조은정 (2).md",
+    "02_Areas/JW/Metropolitan/2026/2026-10-19 (월) 조은정 (1).md",
+    "02_Areas/JW/Metropolitan/2026/2026-10-12 (월) 조은정.md",
+    "02_Areas/JW/Metropolitan/2026/2026-10-12 (월) 나예빈 (예정).md",
+    "02_Areas/JW/Metropolitan/2026/2026-09-14 (월) 조은정 (5).md",
+    "02_Areas/JW/Metropolitan/2026/2026-09-14 (월) 조은정 (4).md",
+    "02_Areas/JW/Metropolitan/2026/2026-09-14 (월) 조은정 (3).md",
+    "02_Areas/JW/Metropolitan/2026/2026-09-14 (월) 조은정 (2).md",
+    "02_Areas/JW/Metropolitan/2026/2026-09-14 (월) 조은정 (1).md",
+    "02_Areas/JW/Metropolitan/2026/2026-09-14 (월) 정영미.md",
+    "02_Areas/JW/Metropolitan/2026/2026-07-18 (토) 양현아.md",
+    "02_Areas/JW/Metropolitan/2026/2026-06-15 (월) 강예린.md",
+    "02_Areas/JW/Metropolitan/2026/2026-06-08 (월) 정승수.md",
+    "02_Areas/JW/Metropolitan/2026/2026-05-02 (토) 강윤성 (3).md",
+    "02_Areas/JW/Metropolitan/2026/2026-05-02 (토) 강윤성 (2).md",
+    "02_Areas/JW/Metropolitan/2026/2026-05-02 (토) 강윤성 (1).md",
+    "02_Areas/JW/Metropolitan/2026/2026-04-27 (월) 강예린.md",
+    "02_Areas/JW/Metropolitan/2026/2026-03-08 (일) 황나민.md",
+    "02_Areas/JW/Metropolitan/2026/2026-03-04 (수) 홍기돈.md",
+    "02_Areas/JW/Metropolitan/2026",
+    "02_Areas/JW/Metropolitan/무제 폴더",
+    "02_Areas/JW/Metropolitan/대특공 경험담 공유 양식.md",
+    "03_Knowledge/Life/생활 정리 체크리스트.md",
+    "02_Areas/JW/Metropolitan",
+    "02_Areas/JW",
+    "02_Areas/Personal",
     "99_Assets/IMG_9976.PNG",
     "99_Assets/IMG_9975.PNG",
     "99_Assets/IMG_9974.PNG",
