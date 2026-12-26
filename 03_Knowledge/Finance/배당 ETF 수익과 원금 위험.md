@@ -3,7 +3,6 @@ type: concept
 created: '2026-12-24'
 updated: '2026-12-24'
 tags:
-  - 지식
   - 배당ETF
   - 커버드콜
   - 월배당

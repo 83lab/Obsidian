@@ -3,7 +3,6 @@ type: concept
 created: '2026-12-25'
 updated: '2026-12-25'
 tags:
-  - 지식
   - AI
   - 부업
   - 디지털상품

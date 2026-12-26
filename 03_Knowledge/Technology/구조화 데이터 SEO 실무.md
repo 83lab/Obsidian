@@ -3,7 +3,6 @@ type: concept
 created: '2026-12-24'
 updated: '2026-12-24'
 tags:
-  - 지식
   - SEO
   - 구조화데이터
   - Schema

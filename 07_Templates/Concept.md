@@ -3,7 +3,6 @@ type: concept
 created: '{{date}}'
 updated: '{{date}}'
 tags:
-  - 지식
 ---
 
 # 개념 이름
