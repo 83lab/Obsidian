@@ -8,16 +8,41 @@
         "type": "tabs",
         "children": [
           {
-            "id": "777d8bb3cd4eb49b",
+            "id": "ca66fda7726e875a",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
+              "type": "markdown",
+              "state": {
+                "file": "00_Inbox/Inbox.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "Inbox"
+            }
+          },
+          {
+            "id": "dd944778815cf14a",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "00_Inbox/노후 준비와 장기 투자 전략.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "노후 준비와 장기 투자 전략"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       }
     ],
     "direction": "vertical"
@@ -184,50 +209,15 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "777d8bb3cd4eb49b",
+  "active": "dd944778815cf14a",
   "lastOpenFiles": [
+    "Pasted image 20261226093816.jpg",
+    "00_Inbox/노후 준비와 장기 투자 전략.md",
+    "00_Inbox/Inbox.md",
     "03_Knowledge/Business/다양한 부업 수익 모델 목록.md",
-    "03_Knowledge/Business/뉴스레터 큐레이션 소스 목록.md",
-    "03_Knowledge/Business/검증된 콘텐츠 패턴 재활용 전략.md",
-    "03_Knowledge/Business/감정과 감각 중심 마케팅.md",
-    "03_Knowledge/Business/상담을 자산으로 만드는 수익화 구조.md",
+    "03_Knowledge/Business/AI 부업 모델 선택 기준.md",
     "03_Knowledge/Business/수익 시스템.md",
-    "03_Knowledge/Business/부업으로 가능한 일 목록.md",
-    "09_Archive/수익 시스템.md",
-    "09_Archive/5가지 수익 시스템.md",
-    "03_Knowledge/Business/5가지 수익 시스템.md",
-    "00_Inbox/5가지 수익 시스템.md",
-    "09_Archive/무제 10.md",
-    "09_Archive/무제 9.md",
-    "09_Archive/무제 8.md",
-    "09_Archive/무제 7.md",
-    "09_Archive/무제 6.md",
-    "09_Archive/무제 5.md",
-    "09_Archive/무제 4.md",
-    "09_Archive/무제 3.md",
-    "09_Archive/무제 2.md",
-    "09_Archive/무제 1.md",
-    "09_Archive/무제.md",
-    "00_Inbox/무제 10.md",
-    "00_Inbox/무제 9.md",
-    "00_Inbox/무제 8.md",
-    "00_Inbox/무제 7.md",
-    "02_Areas/JW/Metropolitan/2026",
-    "02_Areas/JW/Metropolitan/무제 폴더",
-    "02_Areas/JW/Metropolitan",
-    "02_Areas/JW",
-    "02_Areas/Personal",
-    "99_Assets/IMG_9976.PNG",
-    "99_Assets/IMG_9975.PNG",
-    "99_Assets/IMG_9974.PNG",
-    "99_Assets/IMG_9973.PNG",
-    "99_Assets/IMG_9797.PNG",
-    "99_Assets/IMG_9796.PNG",
-    "99_Assets/IMG_9795.PNG",
-    "99_Assets/IMG_9446.PNG",
-    "99_Assets/IMG_9383.PNG",
-    "99_Assets/IMG_9353.PNG",
-    "무제 1",
-    "무제"
+    "03_Knowledge/Business/상담을 자산으로 만드는 수익화 구조.md",
+    "03_Knowledge/Business/검증된 콘텐츠 패턴 재활용 전략.md"
   ]
 }

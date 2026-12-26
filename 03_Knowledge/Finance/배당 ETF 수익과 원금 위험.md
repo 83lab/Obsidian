@@ -34,5 +34,3 @@ tags:
 - [[미국 ETF 투자 계좌 세팅 전략]]
 
 ## 참고 자료
-
-- 원본: `09_Archive/배당 ETF 유형 구분.md`, `09_Archive/미국 ETF 중심 커버드콜 ETF 활용.md`

@@ -59,6 +59,4 @@ $(document).ready(function () {
 
 ## 참고 자료
 
-- 원본: `09_Archive/DOMContentLoaded.md`
-
 ## 나의 생각

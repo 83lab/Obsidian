@@ -41,14 +41,11 @@ AI 도구는 프레젠테이션·챗봇·코딩·이미지·디자인·자동화
 
 ## 참고 자료
 
-- 원본: `09_Archive/AI Tools 분류.md`
-
 ## 추가로 수집한 도구 후보
 
 - 디자인·웹 제작 후보로 Adobe Project Neo, Uizard, instorier가, 개발 보조 후보로 Tabnine이 언급되었습니다.
 - 생성형 미디어 후보로 Stable Video Diffusion, Draw Things, Google AI Studio가 캡처에 등장합니다.
 - 이는 수집 당시의 소개 목록일 뿐 현재 제공 기능·가격·지원 기기·상업적 이용 조건을 검증한 자료가 아닙니다. 사용 전에 공식 제품 문서와 라이선스를 확인합니다.
-- 원본 캡처: ``09_Archive/무제 29``, ``09_Archive/무제 34``, ``09_Archive/무제 41``, ``09_Archive/무제 45``, ``09_Archive/무제 64``
 
 ## 2026-12-26 통합 도구 후보
 
@@ -58,4 +55,3 @@ AI 도구는 프레젠테이션·챗봇·코딩·이미지·디자인·자동화
 - 노션 세팅 후보로 Notionway 템플릿과 Indify, Kairo, Notion2Charts, StudyWithMe, Widgetbox, Flocus 위젯이 수집되었습니다. 위젯의 가동 시간과 개인정보 처리 방식을 확인해야 합니다.
 - 개발·웹 후보로 OKKY 코딩 가이드와 RESTful API 가이드 등이 캡처되었으며 라이선스, 상업 이용, API 변경을 공식 문서에서 확인해야 합니다.
 - 무료 크레딧과 요금은 게시 시점 기준이므로 현재 이용 조건을 확인하고 출처가 불명확한 모델의 라이선스를 추정하지 않습니다.
-- 원본 캡처: `09_Archive/무제 9`, `09_Archive/무제 10`, `09_Archive/무제 13`, `09_Archive/무제 19`, `09_Archive/무제 39`, `09_Archive/무제 53`

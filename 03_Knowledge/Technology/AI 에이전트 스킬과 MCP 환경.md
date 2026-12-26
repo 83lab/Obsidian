@@ -37,8 +37,6 @@ AI 에이전트 스킬은 반복 작업을 모듈로 재사용하고 MCP는 디�
 
 ## 참고 자료
 
-- 원본: `09_Archive/SkillsMP,  Skills COKAC.md`, `09_Archive/Pencil.dev 관련 내용.md`
-
 ## 스크린샷 AI 자동화 보완
 
 - Gemini와 Mapify는 마인드맵과 초안에, GPT 프로젝트 예약은 반복 작업에, Claude 교차검증은 검증에 활용되는 도구 조합으로 소개되었습니다.

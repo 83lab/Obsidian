@@ -55,6 +55,4 @@ npm run dev
 
 ## 참고 자료
 
-- 원본: `09_Archive/Setting Project.md`
-
 ## 나의 생각
