@@ -4,45 +4,20 @@
     "type": "split",
     "children": [
       {
-        "id": "2e22510f35adf71b",
+        "id": "17d30e0218898bcc",
         "type": "tabs",
         "children": [
           {
-            "id": "ca66fda7726e875a",
+            "id": "6e8a7393db6984be",
             "type": "leaf",
             "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_Inbox/Inbox.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "Inbox"
-            }
-          },
-          {
-            "id": "dd944778815cf14a",
-            "type": "leaf",
-            "state": {
-              "type": "markdown",
-              "state": {
-                "file": "00_Inbox/노후 준비와 장기 투자 전략.md",
-                "mode": "source",
-                "source": false,
-                "backlinks": null,
-                "propertiesDisplay": null,
-                "inlineTitle": null
-              },
-              "icon": "lucide-file",
-              "title": "노후 준비와 장기 투자 전략"
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "그래프 뷰"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "vertical"
@@ -209,15 +184,35 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "dd944778815cf14a",
+  "active": "6e8a7393db6984be",
   "lastOpenFiles": [
-    "Pasted image 20261226093816.jpg",
-    "00_Inbox/노후 준비와 장기 투자 전략.md",
-    "00_Inbox/Inbox.md",
-    "03_Knowledge/Business/다양한 부업 수익 모델 목록.md",
-    "03_Knowledge/Business/AI 부업 모델 선택 기준.md",
-    "03_Knowledge/Business/수익 시스템.md",
-    "03_Knowledge/Business/상담을 자산으로 만드는 수익화 구조.md",
-    "03_Knowledge/Business/검증된 콘텐츠 패턴 재활용 전략.md"
+    "09_Archive/무제 16.md",
+    "09_Archive/무제 15.md",
+    "09_Archive/무제 14.md",
+    "09_Archive/무제 13.md",
+    "09_Archive/무제 12.md",
+    "09_Archive/무제 10.md",
+    "09_Archive/무제 9.md",
+    "09_Archive/무제 8.md",
+    "09_Archive/무제 7.md",
+    "09_Archive/무제 6.md",
+    "09_Archive/무제 5.md",
+    "09_Archive/무제 4.md",
+    "09_Archive/무제 3.md",
+    "09_Archive/무제 2.md",
+    "09_Archive/무제 1.md",
+    "09_Archive/무제.md",
+    "00_Inbox/무제 18.md",
+    "09_Archive/무제 24.md",
+    "09_Archive/무제 23.md",
+    "09_Archive/무제 22.md",
+    "09_Archive/무제 21.md",
+    "09_Archive/무제 20.md",
+    "09_Archive/무제 19.md",
+    "09_Archive/무제 18.md",
+    "09_Archive/무제 17.md",
+    "03_Knowledge/Life/우삼겹 갈비탕 조리 메모.md",
+    "무제",
+    "Pasted image 20261226093816.jpg"
   ]
 }
