@@ -29,6 +29,73 @@ MyKnowledge 볼트에서 AI가 수행한 파일 읽기, 생성, 수정 작업 �
 
 ## 작업 이력
 
+- **작업 날짜**: `2026-12-30 05:38`
+- **작업 목적**: `/inbox` 미처리 항목의 레티놀·모공 케어, 베르베린·오메가3 메모와 노원·도봉·강북 고기 맛집 후보를 기존 지식 노트에 통합하고 원본을 아카이브로 이동
+- **사용한 AI 모델**: Copilot SDK (VS Code)
+- **읽은 파일**:
+  - `00_Inbox/무제.md`
+  - `00_Inbox/무제 1.md`
+  - `08_System/Prompts/05-Inbox-to-Knowledge.md`
+  - `07_Templates/Concept.md`
+  - 관련 Skin, Health, Travel 노트
+- **생성한 파일**: 없음
+- **수정한 파일**:
+  - `03_Knowledge/Skin/피부 관리 루틴.md`
+  - `03_Knowledge/Skin/코 피지 관리 핵심 루틴.md`
+  - `03_Knowledge/Health/영양제 섭취 가이드.md`
+  - `03_Knowledge/Travel/서울 수도권 맛집 카페 북마크.md`
+  - `00_Inbox/무제.md`
+  - `00_Inbox/무제 1.md`
+- **주요 변경 내용**: 레티놀과 나이아신아마이드 병용 자극, 이데셀크림·비판텐 혼합 후기와 모공 루틴을 피부 노트에 통합했습니다. 베르베린·오메가3 제형과 알 수 안내의 근거 한계를 영양제 노트에 명시했고, 노원·도봉·강북 고기 맛집 8곳을 여행 북마크에 후보로 추가했습니다.
+- **사용자 승인 여부**: 미해당 (`/inbox` 스킬 호출 범위의 사전 승인)
+- **작업 결과**: 처리 완료
+
+- **작업 날짜**: `2026-12-29 09:51`
+- **작업 목적**: `/inbox` 미처리 항목의 피부 색소·피지, 숏폼 벤치마킹, Apple Log 촬영과 AI 채널 메모를 기존 지식 노트에 통합하고 원본을 아카이브로 이동
+- **사용한 AI 모델**: Copilot SDK (VS Code)
+- **읽은 파일**:
+  - `00_Inbox/무제.md`
+  - `00_Inbox/무제 1.md`
+  - `00_Inbox/무제 2.md`
+  - `00_Inbox/무제 3.md`
+  - 관련 Skin, Business, Methods, Technology 노트
+- **생성한 파일**: 없음
+- **수정한 파일**:
+  - `03_Knowledge/Skin/흉터와 색소침착 관리 제품.md`
+  - `03_Knowledge/Skin/코 피지 관리 핵심 루틴.md`
+  - `03_Knowledge/Business/검증된 콘텐츠 패턴 재활용 전략.md`
+  - `03_Knowledge/Methods/숏폼 후킹과 릴스 제작 템플릿.md`
+  - `03_Knowledge/Methods/영상 LUT 색감 보정 실무.md`
+  - `03_Knowledge/Methods/가성비 유튜브 촬영 장비.md`
+  - `03_Knowledge/Technology/AI 영상 생성 편집 도구 선택.md`
+- **주요 변경 내용**: 갈색 여드름 자국의 나이아신아마이드·아젤라산·피코토닝 관리 메모를 피부 노트에 통합했고, 약국 모공템과 광고성 제품 주의사항을 피지 노트에 반영했습니다. SNS 성장 순서와 숏폼 벤치마킹, Apple Log/LUT 촬영, 브이로그 장비, AI 무노출 채널 아이디어를 각각의 기존 제작 노트에 통합했습니다.
+- **사용자 승인 여부**: 미해당 (`/inbox` 스킬 호출 범위의 사전 승인)
+- **작업 결과**: 처리 완료
+
+- **작업 날짜**: `2026-12-28 08:45`
+- **작업 목적**: `/inbox` 미처리 항목을 기존 지식 노트에 통합하거나 신규 Life 노트로 정리하고 원본을 아카이브로 이동
+- **사용한 AI 모델**: Copilot SDK (VS Code)
+- **읽은 파일**:
+  - `00_Inbox/무제.md`
+  - `00_Inbox/무제 1.md`
+  - `00_Inbox/무제 2.md`
+  - `00_Inbox/무제 3.md`
+  - 관련 Travel, Business, Life, Health, Skin, Principles, Technology 노트
+- **생성한 파일**:
+  - `03_Knowledge/Life/계란 감바스 조리 메모.md`
+- **수정한 파일**:
+  - `03_Knowledge/Travel/서울 수도권 맛집 카페 북마크.md`
+  - `03_Knowledge/Business/AI 부업 모델 선택 기준.md`
+  - `03_Knowledge/Life/계정 금융 보안 점검과 실생활 안전.md`
+  - `03_Knowledge/Health/주 5일 웨이트 분할 루틴.md`
+  - `03_Knowledge/Health/30일 셀프케어 챌린지.md`
+  - `03_Knowledge/Principles/시작 장벽을 낮추는 마인드셋.md`
+  - `03_Knowledge/Skin/코 피지 관리 핵심 루틴.md`
+  - `03_Knowledge/Technology/AI 비서 활용 구조.md`
+- **주요 변경 내용**: 고성 카페와 서울 근교 카페 순위, UGC 모집 경고, 안심차단, 운동·식단 메모, 108배 운동 메모, 감정 문구, 모공 크림 광고 메모를 관련 기존 노트에 통합했습니다. 계란 감바스는 별도 Life 노트를 생성했습니다.
+- **사용자 승인 여부**: 미해당 (`/inbox` 스킬 호출 범위의 사전 승인)
+- **작업 결과**: 처리 완료; `무제 2.md`는 내용이 없어 `보류` 상태로 Inbox에 유지
+
 - **작업 날짜**: `2026-12-26 09:41`
 - **작업 목적**: `/inbox` 미처리 항목을 지식 노트로 정리하고 원본을 아카이브로 이동
 - **사용한 AI 모델**: Copilot SDK (VS Code)
