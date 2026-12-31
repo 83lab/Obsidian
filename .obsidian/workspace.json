@@ -4,21 +4,11 @@
     "type": "split",
     "children": [
       {
-        "id": "a5e50d1ad2059b12",
+        "id": "1ffd3d8258abf542",
         "type": "tabs",
         "children": [
           {
-            "id": "7b922b047593c7bb",
-            "type": "leaf",
-            "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
-            }
-          },
-          {
-            "id": "706436bb66dc845d",
+            "id": "ef9e27044c0eeb8d",
             "type": "leaf",
             "state": {
               "type": "graph",
@@ -61,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "tag:#순회대회",
+                "query": "2024-11-15",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -85,8 +75,7 @@
               "title": "북마크"
             }
           }
-        ],
-        "currentTab": 1
+        ]
       }
     ],
     "direction": "horizontal",
@@ -142,7 +131,7 @@
                 "sortOrder": "frequency",
                 "useHierarchy": true,
                 "showSearch": true,
-                "searchQuery": "순회"
+                "searchQuery": ""
               },
               "icon": "lucide-tags",
               "title": "태그"
@@ -195,35 +184,35 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "7b922b047593c7bb",
+  "active": "ef9e27044c0eeb8d",
   "lastOpenFiles": [
-    "02_Areas/JW/Meeting/회중의 장로들을 각별히 존중하십시오.md",
-    "02_Areas/JW/Meeting/좋은 소식이 그들의 생활에서 힘을 발휘하다 — 아굴라와 브리스길라.md",
-    "02_Areas/JW/Meeting/좋은 소식이 그들의 생활에서 힘을 발휘하다 — 스데반.md",
-    "02_Areas/JW/Meeting/좋은 소식이 그들의 생활에서 힘을 발휘하다 — 빌립.md",
-    "02_Areas/JW/Meeting/좋은 소식에 합당하게 행동하십시오.md",
-    "02_Areas/JW/Meeting/적극적인 태도로 전파 활동에 참여하십시오.md",
-    "02_Areas/JW/Meeting/이번 주말 특별 모임에 사람들을 초대하기 위한 적극적인 전파 활동.md",
-    "02_Areas/JW/Meeting/사람들에게 계속 사랑을 나타내십시오.md",
-    "02_Areas/JW/Meeting/봉사의 직무를 끝까지 완수하십시오.md",
+    "02_Areas/JW/Meeting/2026-12-29 회중의 장로들을 각별히 존중하십시오.md",
+    "02_Areas/JW/Meeting/2024-11-13 중국인 유학생 및 젊은 사람들과 자연스럽게 대화하는 방법.md",
+    "02_Areas/JW/Meeting/2024-11-15 회중의 성장에 기여하십시오.md",
+    "02_Areas/JW/Meeting/2024-11-15 젊은 사람들과 대화할 수 있는 세 가지 지식과 인생의 의미.md",
+    "02_Areas/JW/Meeting/2024-11-15 장로와 봉사의 종 모임 주요 내용 정리.md",
+    "08_System/Logs/AI-Work-Log.md",
+    "09_Archive/무제 1.md",
+    "09_Archive/무제.md",
+    "02_Areas/JW/Meeting/2026-12-30 주말 특별 모임에 사람들을 초대하기 위한 적극적인 전파 활동.md",
+    "02_Areas/JW/Meeting/2026-12-30 적극적인 태도로 전파 활동에 참여하십시오.md",
+    "03_Knowledge/Health/영양제 섭취 가이드.md",
+    "02_Areas/JW/Meeting/2026-08-15 봉사의 직무를 끝까지 완수하십시오.md",
+    "02_Areas/JW/Meeting/2026-08-15 사람들에게 계속 사랑을 나타내십시오.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 스데반.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식에 합당하게 행동하십시오..md",
+    "02_Areas/JW/Meeting/2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 빌립.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식에 합당하게 행동하십시오.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 아굴라와 브리스길라.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 디도.md",
+    "02_Areas/JW/Meeting/2024-11-09 더 많은 사람을 돕기 위해 무엇이든 하십시오.md",
+    "02_Areas/JW/Meeting/2024-11-09 그리스도의 좋은 소식에 계속 순종하십시오.md",
+    "02_Areas/JW/Metropolitan/Experiences.md",
+    "02_Areas/JW/Meeting/무제 4.md",
+    "02_Areas/JW/Meeting/무제 7.md",
+    "02_Areas/JW/Meeting/무제 8.md",
     "무제.canvas",
-    "2026-12-30.md",
-    "00_Inbox/Inbox.md",
-    "03_Knowledge/Travel/북마크 술집.md",
-    "03_Knowledge/Travel/북마크 음식점.md",
-    "03_Knowledge/Travel/북마크 카페.md",
-    "03_Knowledge/Travel/카페 북마크.md",
-    "03_Knowledge/Travel/술집 북마크.md",
-    "03_Knowledge/Travel/서울 수도권 맛집 카페 북마크.md",
-    "03_Knowledge/Travel/구리와 성북구 맛집 카페 목록.md",
-    "03_Knowledge/Travel/카페 북마크 리스트.md",
-    "03_Knowledge/Travel/음식점 북마크.md",
-    "03_Knowledge/Travel/음식점 북마크 리스트.md",
-    "03_Knowledge/Travel/동대문 충신 청구 카페 명소.md",
-    "03_Knowledge/Travel/서울 근교 대형 카페.md",
-    "03_Knowledge/Travel/서울 카페 리스트.md",
-    "참고 노트 1.md",
-    "03_Knowledge/Travel/서울 카페 북마크 리스트.md",
     "무제",
     "Pasted image 20261226093816.jpg"
   ]
