@@ -4,17 +4,17 @@
     "type": "split",
     "children": [
       {
-        "id": "1ffd3d8258abf542",
+        "id": "3441c38a30fd2f97",
         "type": "tabs",
         "children": [
           {
-            "id": "ef9e27044c0eeb8d",
+            "id": "8b22ccf922446ba5",
             "type": "leaf",
             "state": {
-              "type": "graph",
+              "type": "empty",
               "state": {},
-              "icon": "lucide-git-fork",
-              "title": "그래프 뷰"
+              "icon": "lucide-file",
+              "title": "새 탭"
             }
           }
         ]
@@ -51,7 +51,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "2024-11-15",
+                "query": "tag:JavaScript",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -184,13 +184,27 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "ef9e27044c0eeb8d",
+  "active": "8b22ccf922446ba5",
   "lastOpenFiles": [
+    "02_Areas/JW/Meeting/2026-12-31 좋은 소식을 전하려는 결심을 유지하는 방법.md",
+    "02_Areas/JW/Meeting/2026-12-31 여호와께서 전파 활동을 인도하신다.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식에 합당하게 행동하십시오.md",
+    "03_Knowledge/Develop/스크롤 방향에 따른 요소 표시 전환.md",
+    "03_Knowledge/Develop/DOM 콘텐츠 로딩 후 스크립트 실행.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 디도.md",
+    "02_Areas/JW/Meeting/2025-01-18 대도시 훈련자 모임.md",
+    "02_Areas/JW/Meeting/2025-05-16 이 소식을 받을 만한 사람을 찾아내십시오.md",
+    "02_Areas/JW/Meeting/2025-05-16.md",
+    "02_Areas/JW/Meeting/2026-08-22 여호와께서 주시는 축복을 계속 누리십시오.md",
+    "02_Areas/JW/Meeting/2026-08-15 사람들에게 계속 사랑을 나타내십시오.md",
+    "02_Areas/JW/Meeting/2024-11-15 장로와 봉사의 종 모임 주요 내용 정리.md",
+    "02_Areas/JW/Meeting/2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다.md",
+    "02_Areas/JW/Meeting/2025-01-18 파이오니아 모임.md",
+    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 빌립.md",
     "02_Areas/JW/Meeting/2026-12-29 회중의 장로들을 각별히 존중하십시오.md",
     "02_Areas/JW/Meeting/2024-11-13 중국인 유학생 및 젊은 사람들과 자연스럽게 대화하는 방법.md",
     "02_Areas/JW/Meeting/2024-11-15 회중의 성장에 기여하십시오.md",
     "02_Areas/JW/Meeting/2024-11-15 젊은 사람들과 대화할 수 있는 세 가지 지식과 인생의 의미.md",
-    "02_Areas/JW/Meeting/2024-11-15 장로와 봉사의 종 모임 주요 내용 정리.md",
     "08_System/Logs/AI-Work-Log.md",
     "09_Archive/무제 1.md",
     "09_Archive/무제.md",
@@ -198,20 +212,6 @@
     "02_Areas/JW/Meeting/2026-12-30 적극적인 태도로 전파 활동에 참여하십시오.md",
     "03_Knowledge/Health/영양제 섭취 가이드.md",
     "02_Areas/JW/Meeting/2026-08-15 봉사의 직무를 끝까지 완수하십시오.md",
-    "02_Areas/JW/Meeting/2026-08-15 사람들에게 계속 사랑을 나타내십시오.md",
-    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 스데반.md",
-    "02_Areas/JW/Meeting/2024-11-09 좋은 소식에 합당하게 행동하십시오..md",
-    "02_Areas/JW/Meeting/2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다.md",
-    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 빌립.md",
-    "02_Areas/JW/Meeting/2024-11-09 좋은 소식에 합당하게 행동하십시오.md",
-    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 아굴라와 브리스길라.md",
-    "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 디도.md",
-    "02_Areas/JW/Meeting/2024-11-09 더 많은 사람을 돕기 위해 무엇이든 하십시오.md",
-    "02_Areas/JW/Meeting/2024-11-09 그리스도의 좋은 소식에 계속 순종하십시오.md",
-    "02_Areas/JW/Metropolitan/Experiences.md",
-    "02_Areas/JW/Meeting/무제 4.md",
-    "02_Areas/JW/Meeting/무제 7.md",
-    "02_Areas/JW/Meeting/무제 8.md",
     "무제.canvas",
     "무제",
     "Pasted image 20261226093816.jpg"

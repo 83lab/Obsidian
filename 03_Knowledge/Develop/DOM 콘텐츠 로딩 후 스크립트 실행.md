@@ -1,12 +1,9 @@
 ---
 type: concept
-created: '2026-12-25'
-updated: '2026-12-25'
+created: 2026-12-25
+updated: 2026-12-25
 tags:
   - JavaScript
-  - DOM
-  - DOMContentLoaded
-  - 스크립트실행
 ---
 
 # DOM 콘텐츠 로딩 후 스크립트 실행
