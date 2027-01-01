@@ -8,16 +8,58 @@
         "type": "tabs",
         "children": [
           {
-            "id": "8b22ccf922446ba5",
+            "id": "17d1a8dcaeb94dfa",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "02_Areas/JW/Meeting/2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
               "icon": "lucide-file",
-              "title": "새 탭"
+              "title": "2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다"
+            }
+          },
+          {
+            "id": "06800a978b0eb61c",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Areas/JW/Meeting/2027-01-01 자신을 사랑하고, 가족을 돌보며, 기쁨과 열심을 유지하십시오.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2027-01-01 자신을 사랑하고, 가족을 돌보며, 기쁨과 열심을 유지하십시오"
+            }
+          },
+          {
+            "id": "395d6c12a1bab30f",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "02_Areas/JW/Meeting/2027-01-01 특별 봉사에서 가장 중요한 특성은 용기.md",
+                "mode": "source",
+                "source": false,
+                "backlinks": null,
+                "propertiesDisplay": null,
+                "inlineTitle": null
+              },
+              "icon": "lucide-file",
+              "title": "2027-01-01 특별 봉사에서 가장 중요한 특성은 용기"
             }
           }
-        ]
+        ],
+        "currentTab": 2
       }
     ],
     "direction": "vertical"
@@ -184,8 +226,14 @@
       "bases:새 베이스 생성하기": false
     }
   },
-  "active": "8b22ccf922446ba5",
+  "active": "395d6c12a1bab30f",
   "lastOpenFiles": [
+    "02_Areas/JW/Meeting/2027-01-01 자신을 사랑하고, 가족을 돌보며, 기쁨과 열심을 유지하십시오.md",
+    "02_Areas/JW/Meeting/2027-01-01 특별 봉사에서 가장 중요한 특성은 용기.md",
+    "02_Areas/JW/Meeting/2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다.md",
+    "00_Inbox/아이폰으로 영화같은 영상 촬영하는 방법.md",
+    "00_Inbox/업스트림 제휴.md",
+    "00_Inbox/Inbox.md",
     "02_Areas/JW/Meeting/2026-12-31 좋은 소식을 전하려는 결심을 유지하는 방법.md",
     "02_Areas/JW/Meeting/2026-12-31 여호와께서 전파 활동을 인도하신다.md",
     "02_Areas/JW/Meeting/2024-11-09 좋은 소식에 합당하게 행동하십시오.md",
@@ -198,7 +246,6 @@
     "02_Areas/JW/Meeting/2026-08-22 여호와께서 주시는 축복을 계속 누리십시오.md",
     "02_Areas/JW/Meeting/2026-08-15 사람들에게 계속 사랑을 나타내십시오.md",
     "02_Areas/JW/Meeting/2024-11-15 장로와 봉사의 종 모임 주요 내용 정리.md",
-    "02_Areas/JW/Meeting/2024-11-09 경건한 행실은 열심히 전파하도록 동기를 부여한다.md",
     "02_Areas/JW/Meeting/2025-01-18 파이오니아 모임.md",
     "02_Areas/JW/Meeting/2024-11-09 좋은 소식이 그들의 생활에서 힘을 발휘하다 — 빌립.md",
     "02_Areas/JW/Meeting/2026-12-29 회중의 장로들을 각별히 존중하십시오.md",
@@ -207,11 +254,6 @@
     "02_Areas/JW/Meeting/2024-11-15 젊은 사람들과 대화할 수 있는 세 가지 지식과 인생의 의미.md",
     "08_System/Logs/AI-Work-Log.md",
     "09_Archive/무제 1.md",
-    "09_Archive/무제.md",
-    "02_Areas/JW/Meeting/2026-12-30 주말 특별 모임에 사람들을 초대하기 위한 적극적인 전파 활동.md",
-    "02_Areas/JW/Meeting/2026-12-30 적극적인 태도로 전파 활동에 참여하십시오.md",
-    "03_Knowledge/Health/영양제 섭취 가이드.md",
-    "02_Areas/JW/Meeting/2026-08-15 봉사의 직무를 끝까지 완수하십시오.md",
     "무제.canvas",
     "무제",
     "Pasted image 20261226093816.jpg"
